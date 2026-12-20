@@ -51,5 +51,6 @@ New service: add a card on the home page, a section in `services.html` with the 
 ## Publish
 1. Work on a branch. Show old and new, with a local preview: `python3 -m http.server 8000`.
 2. Commit, push or merge to `main` only after a clear yes from the owner. `main` is the live site.
-3. Never delete `CNAME` or `.nojekyll`.
-4. After publishing, open the live page and check it.
+3. When `style.css` changes, change the `?v=` value after it in every page. If not, returning visitors get the new page with the old styles.
+4. Never delete `CNAME` or `.nojekyll`.
+5. After publishing, open the live page and check it.
