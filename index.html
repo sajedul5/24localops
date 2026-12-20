@@ -8,19 +8,16 @@
 <meta name="theme-color" content="#0a0a0a">
 <link rel="canonical" href="https://24localops.com/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-
 <meta property="og:type" content="website">
 <meta property="og:title" content="24LocalOps — Simple cloud help for Bangladesh">
 <meta property="og:description" content="AWS, Google Cloud, DevOps and AI Ops. Lower bills, fewer problems. Free cloud cost check.">
 <meta property="og:url" content="https://24localops.com/">
 <meta property="og:image" content="https://24localops.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@700&family=Source+Serif+4:opsz,wght@8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -39,202 +36,176 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="nav">
-  <div class="wrap nav-inner">
-    <a href="#top" class="logo" aria-label="24LocalOps home"><span class="logo-mark">24</span>LocalOps</a>
-    <nav aria-label="Main">
-      <ul class="nav-links">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#cost">Free Cost Check</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#faq">FAQ</a></li>
-      </ul>
-    </nav>
-    <a href="#contact" class="btn btn-sm">Contact</a>
+  <div class="wrap nav-in">
+    <a class="logo" href="#main" aria-label="24LocalOps home"><b>24</b>LocalOps</a>
+    <nav class="links" aria-label="Main"><a href="services.html">Services</a><a href="#cost">Free cost check</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
+    <a class="btn small light" href="#contact">Contact</a>
+    <details class="menu"><summary>Menu</summary><nav aria-label="Phone menu"><a href="services.html">Services</a><a href="#cost">Free cost check</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav></details>
   </div>
 </header>
-
 <main id="main">
 
-  <!-- HERO -->
-  <section class="hero" id="top">
-    <div class="wrap">
-      <p class="eyebrow mono">// AWS · Google Cloud · DevOps · AI Ops</p>
-      <h1>Your cloud,<br>made simple.</h1>
-      <p class="lead">I help businesses in Bangladesh run AWS and Google Cloud the right way: lower bills, fewer problems, faster releases. 5 years in DevOps, 6 in tech. You ask, I help.</p>
-      <div class="hero-cta">
-        <a href="#cost" class="btn">Free cloud cost check</a>
-        <a href="#contact" class="btn btn-ghost">Talk to me →</a>
-      </div>
-      <ul class="hero-stats" aria-label="Experience">
-        <li><strong>5 yrs</strong><span>in DevOps, 6 in tech</span></li>
-        <li><strong>AWS</strong><span>setup, migration &amp; cost saving</span></li>
-        <li><strong>GCP</strong><span>Certified Professional Cloud Architect</span></li>
-        <li><strong>1 day</strong><span>I reply within one working day</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- PROBLEMS -->
-  <section class="section section-alt" id="problems">
-    <div class="wrap">
-      <p class="eyebrow mono">Sound familiar?</p>
-      <h2>Common cloud problems.</h2>
-      <ul class="problems">
-        <li>“Our AWS bill keeps going up and we don't know why.”</li>
-        <li>“Our Google Cloud cost is too high for our size.”</li>
-        <li>“Deploying is slow and scary.”</li>
-        <li>“Our server goes down and nobody knows until customers call.”</li>
-        <li>“We want to use AI, but don't know where to start.”</li>
-        <li>“We have no DevOps person on the team.”</li>
-      </ul>
-      <p class="problems-answer">All of these can be fixed. <a href="#contact">Let's talk.</a></p>
-    </div>
-  </section>
-
-  <!-- SERVICES -->
-  <section class="section" id="services">
-    <div class="wrap">
-      <p class="eyebrow mono">Services</p>
-      <h2>What I do.</h2>
-      <div class="grid-4">
-        <article class="card">
-          <span class="card-num mono">01</span>
-          <h3>AWS</h3>
-          <p>Set up, move to, and run AWS properly. Secure, reliable and not wasting money.</p>
-        </article>
-        <article class="card">
-          <span class="card-num mono">02</span>
-          <h3>Google Cloud</h3>
-          <p>Same care for GCP. Clean setup, right-sized resources, lower monthly cost.</p>
-        </article>
-        <article class="card">
-          <span class="card-num mono">03</span>
-          <h3>DevOps</h3>
-          <p>Automatic deploys, Docker and Kubernetes, monitoring and alerts. Release without fear.</p>
-        </article>
-        <article class="card">
-          <span class="card-num mono">04</span>
-          <h3>AI Ops</h3>
-          <p>Use AI like Claude to work faster: smarter alerts, quicker fixes, AI help for your engineers.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- COST -->
-  <section class="section invert" id="cost">
-    <div class="wrap audit">
+  <section class="hero dark">
+    <div class="wrap hero-in">
       <div>
-        <p class="eyebrow mono">Free</p>
-        <h2>Free cloud cost check.</h2>
+        <p class="place"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1a5 5 0 0 0-5 5c0 3.6 5 9 5 9s5-5.4 5-9a5 5 0 0 0-5-5Zm0 7a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"/></svg>Dhaka, Bangladesh</p>
+        <h1>Your cloud, made simple.</h1>
+        <p class="lead">Help with AWS, Google Cloud, DevOps and AI. Tell me the problem and I will tell you the next step.</p>
+        <form class="ask" action="https://wa.me/8801517167619" method="get">
+          <label for="need">What do you need help with?</label>
+          <select id="need" name="text">
+              <option value="Hi 24LocalOps, my AWS bill is too high. I want a free cost check.">My AWS bill is too high</option>
+              <option value="Hi 24LocalOps, my Google Cloud bill is too high. I want a free cost check.">My Google Cloud bill is too high</option>
+              <option value="Hi 24LocalOps, I want to set up or move to the cloud.">Set up or move to the cloud</option>
+              <option value="Hi 24LocalOps, I need help with deploys and CI/CD.">Make deploys easier and safer</option>
+              <option value="Hi 24LocalOps, my server has problems and I need help.">My server has problems</option>
+              <option value="Hi 24LocalOps, I want to use AI in our work.">Use AI in our work</option>
+          </select>
+          <div class="ask-row"><button class="btn" type="submit">Ask on WhatsApp</button><a href="services.html">See all services</a></div>
+          <small>Opens WhatsApp with a ready message. You can change it before you send.</small>
+        </form>
+      </div>
+      <div class="sample" role="group" aria-label="Sample of a cloud cost check">
+        <div class="sample-top"><p>Cloud cost check</p><span>Sample</span></div>
+        <ul>
+          <li><strong>Test server on all night</strong><span>Nobody uses it after 8 pm</span><em>Switch off</em></li>
+          <li><strong>Server too big</strong><span>Uses a small part of its power</span><em>Make smaller</em></li>
+          <li><strong>Old disks and backups</strong><span>Not connected to anything</span><em>Review</em></li>
+          <li><strong>Unused IP address</strong><span>Still on the monthly bill</span><em>Release</em></li>
+          <li><strong>Paying full price</strong><span>Steady use, no savings plan</span><em>Change plan</em></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="say">
+    <div class="wrap">
+      <p><strong>I help businesses in Bangladesh run AWS and Google Cloud the right way.</strong> <span>Lower bills, fewer problems and faster releases, explained in plain words. You ask, I help.</span></p>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="head"><h2>What I can do for you</h2></div>
+      <div class="cards">
+        <article class="card">
+          <div><h3>AWS</h3><p>Set up, move to, and run AWS properly. Secure, reliable and not wasting money.</p><a class="btn small" href="services.html#aws" aria-label="AWS details">Details</a></div>
+          <svg viewBox="0 0 132 132" fill="none" stroke="#0a0a0a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="20" y="20" width="92" height="26" rx="6" fill="#fff"/><rect x="20" y="53" width="92" height="26" rx="6" fill="#fff"/><rect x="20" y="86" width="92" height="26" rx="6" fill="#0a0a0a"/><circle cx="35" cy="33" r="4" fill="#0a0a0a" stroke="none"/><circle cx="35" cy="66" r="4" fill="#0a0a0a" stroke="none"/><circle cx="35" cy="99" r="4" fill="#fff" stroke="none"/><path d="M72 33h26M72 66h26"/><path d="M72 99h26" stroke="#fff"/></svg>
+        </article>
+        <article class="card">
+          <div><h3>Google Cloud</h3><p>Same care for Google Cloud. Clean setup, right-sized servers, lower monthly cost.</p><a class="btn small" href="services.html#google-cloud" aria-label="Google Cloud details">Details</a></div>
+          <svg viewBox="0 0 132 132" fill="none" stroke="#0a0a0a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="100" height="100" rx="10" stroke-dasharray="5 7"/><rect x="16" y="56" width="60" height="60" rx="8" fill="#0a0a0a"/><path d="M106 26L86 46M86 32v14h14"/></svg>
+        </article>
+        <article class="card">
+          <div><h3>DevOps</h3><p>Automatic deploys, Docker and Kubernetes, monitoring and alerts. Release without fear.</p><a class="btn small" href="services.html#devops" aria-label="DevOps details">Details</a></div>
+          <svg viewBox="0 0 132 132" fill="none" stroke="#0a0a0a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 66h72"/><circle cx="24" cy="66" r="12" fill="#fff"/><circle cx="66" cy="66" r="12" fill="#fff"/><circle cx="108" cy="66" r="12" fill="#0a0a0a"/><path d="M103 66l4 4 7-8" stroke="#fff"/><path d="M66 54V34h-30M66 78v20h30"/><circle cx="32" cy="34" r="4" fill="#0a0a0a" stroke="none"/><circle cx="100" cy="98" r="4" fill="#0a0a0a" stroke="none"/></svg>
+        </article>
+        <article class="card">
+          <div><h3>AI Ops</h3><p>Use AI like Claude to work faster: smarter alerts, quicker fixes, help for your engineers.</p><a class="btn small" href="services.html#ai-ops" aria-label="AI Ops details">Details</a></div>
+          <svg viewBox="0 0 132 132" fill="none" stroke="#0a0a0a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="26" width="104" height="72" rx="10" fill="#fff"/><path d="M28 66h18l8-18 12 34 9-16h29"/><path d="M50 114h32"/><circle cx="104" cy="32" r="13" fill="#0a0a0a"/><path d="M104 26v7M104 37.5v.2" stroke="#fff"/></svg>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="head"><h2>Which one sounds like you?</h2></div>
+      <ul class="rows">
+        <li><a href="services.html#aws"><strong>“Our AWS bill keeps going up and we don't know why.”</strong><span>See AWS help</span></a></li>
+        <li><a href="services.html#google-cloud"><strong>“Our Google Cloud cost is too high for our size.”</strong><span>See Google Cloud help</span></a></li>
+        <li><a href="services.html#devops"><strong>“Deploying is slow and scary.”</strong><span>See DevOps help</span></a></li>
+        <li><a href="services.html#devops"><strong>“Our server goes down and nobody knows until customers call.”</strong><span>See DevOps help</span></a></li>
+        <li><a href="services.html#ai-ops"><strong>“We want to use AI, but don't know where to start.”</strong><span>See AI Ops help</span></a></li>
+        <li><a href="services.html#devops"><strong>“We have no DevOps person on the team.”</strong><span>See DevOps help</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section dark" id="cost">
+    <div class="wrap split">
+      <div>
+        <h2>Free cloud cost check</h2>
         <p class="lead">AWS or Google Cloud bill too high? I'll look at it for free and show you where the money is going and what you can cut.</p>
-        <a href="#contact" class="btn btn-light">Get my free check</a>
+        <a class="btn" href="https://wa.me/8801517167619?text=Hi%2024LocalOps%2C%20I%20want%20a%20free%20cloud%20cost%20check." rel="noopener">Get my free check</a>
       </div>
-      <ol class="audit-list">
-        <li><span class="mono">01</span>Servers that are too big or doing nothing</li>
-        <li><span class="mono">02</span>Old disks, backups and IPs you still pay for</li>
-        <li><span class="mono">03</span>Cheaper pricing plans you can switch to</li>
-        <li><span class="mono">04</span>Hidden network and data costs</li>
-        <li><span class="mono">05</span>A simple list: what to fix first, how much you could save</li>
-      </ol>
+      <ul class="checks">
+        <li>Servers that are too big or doing nothing</li>
+        <li>Old disks, backups and IPs you still pay for</li>
+        <li>Cheaper pricing plans you can switch to</li>
+        <li>Hidden network and data costs</li>
+        <li>A simple list: what to fix first, how much you could save</li>
+      </ul>
     </div>
   </section>
 
-  <!-- ABOUT -->
   <section class="section" id="about">
-    <div class="wrap why">
+    <div class="wrap split">
       <div>
-        <p class="eyebrow mono">About</p>
         <h2>Hi, I'm Sajedul.</h2>
-        <p class="lead">I have 5 years in DevOps and 6 in tech. I build and run cloud systems on AWS and Google Cloud. I started 24LocalOps so businesses in Bangladesh can get the same quality cloud help that big companies get, at a fair local price.</p>
+        <p class="lead">I build and run cloud systems on AWS and Google Cloud. I started 24LocalOps so businesses in Bangladesh can get the same quality cloud help that big companies get, at a fair local price.</p>
         <p class="bn" lang="bn">আপনার cloud এর যেকোনো সমস্যায়, আমি আছি।</p>
       </div>
-      <div>
-        <h3>Skills</h3>
-        <ul class="chips">
-          <li>AWS</li><li>Google Cloud</li><li>Kubernetes</li><li>Docker</li>
-          <li>Terraform</li><li>CI/CD</li><li>GitHub Actions</li><li>Jenkins</li>
-          <li>Argo CD</li><li>Linux</li><li>Monitoring</li><li>Cost Saving</li>
-          <li>Security</li><li>AI / Claude</li>
-        </ul>
-        <h3>Certifications</h3>
-        <ul class="certs-list">
-          <li>Google Cloud Professional Cloud Architect</li>
-          <li>Google Cloud Associate Cloud Engineer</li>
-        </ul>
-        <h3 style="margin-top:28px">AWS learning</h3>
-        <ul class="certs-list">
-          <li>9 AWS microcredentials</li>
-        </ul>
-      </div>
+      <dl class="facts">
+        <div><dt>Experience</dt><dd>5 years in DevOps, 6 in tech</dd></div>
+        <div><dt>Certifications</dt><dd>Google Cloud Professional Cloud Architect<br>Google Cloud Associate Cloud Engineer</dd></div>
+        <div><dt>AWS learning</dt><dd>9 AWS microcredentials</dd></div>
+        <div><dt>Tools</dt><dd>Kubernetes, Docker, Terraform, GitHub Actions, Jenkins, Argo CD, Linux, Claude</dd></div>
+        <div><dt>Reply time</dt><dd>Within one working day</dd></div>
+      </dl>
     </div>
   </section>
 
-  <!-- PROCESS -->
-  <section class="section section-alt" id="process">
+  <section class="section soft" id="process">
     <div class="wrap">
-      <p class="eyebrow mono">How it works</p>
-      <h2>Simple steps.</h2>
+      <div class="head"><h2>How it works</h2></div>
       <ol class="steps">
-        <li><span class="mono">1</span><h3>Message me</h3><p>Tell me your problem on WhatsApp, Facebook or email.</p></li>
-        <li><span class="mono">2</span><h3>Free check</h3><p>I look at your setup and tell you honestly what's wrong.</p></li>
-        <li><span class="mono">3</span><h3>Clear price</h3><p>Fixed price in BDT. No surprises.</p></li>
-        <li><span class="mono">4</span><h3>Fix &amp; support</h3><p>I fix it, explain it, and stay available when you need help.</p></li>
+        <li><h3>Message me</h3><p>Tell me your problem on WhatsApp, Facebook or email.</p></li>
+        <li><h3>Free check</h3><p>I look at your setup and tell you honestly what's wrong.</p></li>
+        <li><h3>Clear price</h3><p>Fixed price in BDT. No surprises.</p></li>
+        <li><h3>Fix and support</h3><p>I fix it, explain it, and stay available when you need help.</p></li>
       </ol>
     </div>
   </section>
 
-  <!-- FAQ -->
   <section class="section" id="faq">
-    <div class="wrap narrow-wrap">
-      <p class="eyebrow mono">FAQ</p>
-      <h2>Questions.</h2>
-      <details>
-        <summary>Is the cost check really free?</summary>
-        <p>Yes. If you want me to fix what I find, I'll give you a fixed price. If not, no problem.</p>
-      </details>
-      <details>
-        <summary>Do you need my password?</summary>
-        <p>No. You give read-only access that you can remove any time. I never ask for passwords or root keys.</p>
-      </details>
-      <details>
-        <summary>We are a small company. Can you help?</summary>
-        <p>Yes. Small teams are who I help most. Getting it right early is much cheaper than fixing it later.</p>
-      </details>
-      <details>
-        <summary>AWS or Google Cloud?</summary>
-        <p>Both. AWS is my main focus, and I work on Google Cloud too.</p>
-      </details>
+    <div class="wrap split">
+      <h2>Questions people ask</h2>
+      <div>
+        <details class="q"><summary>Is the cost check really free?</summary><p>Yes. If you want me to fix what I find, I'll give you a fixed price. If not, no problem.</p></details>
+        <details class="q"><summary>Do you need my password?</summary><p>No. You give read-only access that you can remove any time. I never ask for passwords or root keys.</p></details>
+        <details class="q"><summary>We are a small company. Can you help?</summary><p>Yes. Small teams are who I help most. Getting it right early is much cheaper than fixing it later.</p></details>
+        <details class="q"><summary>AWS or Google Cloud?</summary><p>Both. AWS is my main focus, and I work on Google Cloud too.</p></details>
+      </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section class="section invert" id="contact">
-    <div class="wrap contact">
-      <p class="eyebrow mono">Contact</p>
-      <h2>Need cloud help?<br>Just ask.</h2>
+  <section class="section dark contact" id="contact">
+    <div class="wrap">
+      <h2>Need cloud help? Just ask.</h2>
       <p class="lead">Message me. I reply within one working day.</p>
-      <div class="contact-actions">
-        <a class="btn btn-light" href="https://wa.me/8801517167619?text=Hi%2024LocalOps%2C%20I%20need%20help%20with%20my%20cloud." rel="noopener">WhatsApp</a>
-        <a class="btn btn-ghost-light" href="https://www.facebook.com/24localops/" rel="noopener" target="_blank">Facebook</a>
-        <a class="btn btn-ghost-light" href="https://www.linkedin.com/in/sajedul-islam-devops" rel="noopener" target="_blank">LinkedIn</a>
-        <a class="btn btn-ghost-light" href="mailto:hello@24localops.com?subject=Cloud%20help">hello@24localops.com</a>
+      <div class="actions">
+        <a class="btn" href="https://wa.me/8801517167619?text=Hi%2024LocalOps%2C%20I%20need%20help%20with%20my%20cloud." rel="noopener">WhatsApp</a>
+        <a class="btn line" href="https://www.facebook.com/24localops/" rel="noopener" target="_blank">Facebook</a>
+        <a class="btn line" href="https://www.linkedin.com/in/sajedul-islam-devops" rel="noopener" target="_blank">LinkedIn</a>
+        <a class="btn line" href="mailto:hello@24localops.com?subject=Cloud%20help">hello@24localops.com</a>
       </div>
     </div>
   </section>
 
 </main>
 
-<footer class="footer">
-  <div class="wrap footer-inner">
-    <a href="#top" class="logo"><span class="logo-mark">24</span>LocalOps</a>
-    <p>AWS · Google Cloud · DevOps · AI Ops — Dhaka, Bangladesh</p>
-    <p class="mono">© <span id="y">2026</span> 24LocalOps</p>
+<footer class="foot">
+  <div class="wrap">
+    <a class="logo" href="./"><b>24</b>LocalOps</a>
+    <nav aria-label="Footer"><a href="services.html">Services</a><a href="https://www.facebook.com/24localops/" rel="noopener">Facebook</a><a href="https://www.linkedin.com/in/sajedul-islam-devops" rel="noopener">LinkedIn</a></nav>
+    <p>Dhaka, Bangladesh · © <span id="y">2026</span> 24LocalOps</p>
   </div>
 </footer>
-
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+document.querySelector('.menu nav').addEventListener('click', e => { if (e.target.closest('a')) document.querySelector('.menu').open = false; });
+</script>
 </body>
 </html>
