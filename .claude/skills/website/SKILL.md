@@ -16,7 +16,7 @@ A business owner in Bangladesh, on a phone, often not technical. In 5 seconds th
 2. **One clear action first** (idea from Uber): black first screen, short headline, one question, one button. Each service card has one "Details" button.
 3. **Calm and simple** (idea from Anthropic): lots of empty space, one statement line in bold and serif, soft grey cards, thin lines.
 4. Take ideas only. Never copy a logo, picture, font file, icon or sentence from another company.
-5. Fonts: Inter for text, Source Serif 4 only for the statement line, JetBrains Mono only for the "24" logo.
+5. Fonts: Inter for text, Source Serif 4 only for the statement line, nothing else. Logo: `assets/logo.svg` (cloud with 24) next to the word "LocalOps"; never redraw or recolour it. When the icon or share picture changes, change its `?v=` too.
 6. Reuse the classes in `style.css` before adding new ones. Pictures are simple black and white SVG drawings.
 7. No framework, no build step, no tracking script, no contact form that stores data.
 
